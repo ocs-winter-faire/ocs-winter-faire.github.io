@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Help spread the word · OCS Winter Faire</title>
+<meta name="description" content="Send a text or drop off flyers. It takes a minute.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ocean Charter School">
+<meta property="og:url" content="https://ocs-winter-faire.github.io/team/">
+<meta property="og:title" content="Help spread the word about the OCS Winter Faire">
+<meta property="og:description" content="Send a text or drop off flyers. It takes a minute.">
+<meta property="og:image" content="https://ocs-winter-faire.github.io/team/assets/share-help-v3.jpg">
+<meta property="og:image:secure_url" content="https://ocs-winter-faire.github.io/team/assets/share-help-v3.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OCS Winter Faire, Sat Dec 12. Help spread the word: send a text or drop off flyers.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Help spread the word about the OCS Winter Faire">
+<meta name="twitter:description" content="Send a text or drop off flyers. It takes a minute.">
+<meta name="twitter:image" content="https://ocs-winter-faire.github.io/team/assets/share-help-v3.jpg">
+<link rel="icon" href="/team/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#35451B; --paper:#F2EFE7; --orange:#DE884A; --peach:#FBC79B; --rust:#932B20;
+  --ink:#2a2a24; --muted:#5d5c55; --line:#dcd6c8; --card:#fffdf8; --soft:#f6efe0;
+  --ok-bg:#e6ecd9; --ok-ink:#2f3d17;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 Montserrat,system-ui,sans-serif}
+a{color:var(--rust)}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+button{font:inherit;cursor:pointer;color:inherit}
+
+header{background:var(--green);color:#f6f1e4;padding:22px 0 34px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.02em;opacity:.9}
+.brand img{height:34px;width:auto}
+header h1{font-size:28px;line-height:1.2;margin:16px 0 6px;font-weight:700}
+header .when{margin:0;font-size:15px;color:var(--peach);font-weight:600}
+header .thanks{margin:12px 0 0;font-size:15px}
+
+section{margin:28px 0}
+h2{font-size:21px;line-height:1.25;color:var(--rust);margin:0 0 6px;font-weight:700}
+.lead{margin:0 0 14px;color:var(--muted);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+
+/* Team bar */
+.teambar{display:grid;gap:10px;margin-top:16px}
+.wiz-sec{margin-top:-20px;position:relative}
+.meter-label{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:4px}
+.meter-label span:last-child{color:var(--muted);font-weight:500}
+.meter{height:10px;border-radius:999px;background:#ece5d6;overflow:hidden}
+.meter i{display:block;height:100%;width:0;border-radius:999px;background:var(--orange);transition:width .6s ease}
+.meter.flyers i{background:var(--green)}
+
+/* My sign-ups */
+.mylist{margin-top:14px}
+.mylist h3{font-size:16px;margin:0 0 6px}
+.myrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0}
+.myrow > div:first-child{flex:1 1 170px;min-width:0}
+.myrow:first-of-type{border-top:0}
+.myrow b{display:block;font-size:15px}
+.myrow small{color:var(--muted);font-size:13px}
+.myacts{display:flex;gap:12px;flex:none}
+.linkbtn{background:none;border:0;padding:4px 0;color:var(--rust);text-decoration:underline;font-size:13px;font-weight:600}
+
+/* Wizard */
+.wiz{padding:18px 16px 20px}
+.steps{display:flex;gap:6px;margin-bottom:14px}
+.steps span{flex:1;height:5px;border-radius:999px;background:#ece5d6}
+.steps span.on{background:var(--orange)}
+.step-of{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.wiz h2{margin:2px 0 4px}
+.wiz .lead{margin-bottom:16px}
+.fade{animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.choice{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;transition:border-color .15s, transform .1s}
+.choice:hover{border-color:var(--orange)}
+.choice:active{transform:scale(.99)}
+.choice svg{flex:none;width:44px;height:44px;display:block}
+.choice b{display:block;font-size:17px;line-height:1.3}
+.choice .meta{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+mark.office{background:var(--peach);color:#2b2b2b;font-weight:700;padding:1px 6px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.choice .meta mark.office{display:inline-block;margin-top:4px}
+.choice{flex-wrap:wrap}
+.choice .open-row{flex:0 0 100%;padding-left:58px;margin-top:-4px}
+.choice .open{display:inline-block;font-size:13px;font-weight:700;color:var(--ok-ink);background:var(--ok-bg);border-radius:999px;padding:2px 10px}
+@media (max-width:420px){
+  .choice{padding:12px;gap:10px}
+  .choice svg{width:36px;height:36px}
+  .choice .open-row{padding-left:0}
+  .choice .open{font-size:12px}
+}
+.share-pill{display:inline-block;font-size:13px;font-weight:700;color:var(--ok-ink);background:var(--ok-bg);border-radius:999px;padding:3px 10px;line-height:1.35}
+.choice[aria-pressed="true"]{border-color:var(--orange);background:#fff6ee}
+.choice-body{flex:1;min-width:0}
+.check{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid #cdbf9f;display:grid;place-items:center;color:#fff;font-weight:700;font-size:15px;margin-top:2px}
+.choice[aria-pressed="true"] .check{background:var(--orange);border-color:var(--orange)}
+.done-h{font-size:12px;font-weight:700;color:var(--rust);margin:18px 0 0;text-transform:uppercase;letter-spacing:.06em}
+.msg{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.msg-label{font-weight:700;font-size:14px;margin:0 0 6px}
+.msg-text{white-space:pre-wrap;font-size:14px;background:var(--soft);border-radius:8px;padding:8px 10px;margin:0 0 8px}
+.msg-text .lnk{color:var(--rust);font-weight:600}
+.btn.small{display:block;width:100%;min-height:40px;padding:8px 16px;font-size:14px}
+body[data-view="flow"] .after{display:none}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--rust);color:#fff;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+
+/* Booth timeline */
+.tl{border-left:3px solid var(--peach);margin:0 0 4px 6px;padding-left:14px}
+.tl-row{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.tl-row:last-child{border-bottom:0}
+.tl-row::before{content:"";position:absolute;left:-21px;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:var(--card);border:3px solid var(--peach)}
+.tl-row.full::before{background:var(--peach)}
+.tl-time b{display:block;font-size:15px}
+.tl-time small{display:block;font-size:12px;color:var(--muted);line-height:1.35}
+.seats{display:flex;gap:6px;flex:none}
+.seat{width:92px;min-height:46px;border-radius:10px;border:2px dashed #cdbf9f;background:#fff;font-size:13px;font-weight:700;color:var(--orange);padding:4px 6px;line-height:1.2;transition:all .15s}
+.seat:hover{border-color:var(--orange)}
+.seat[aria-pressed="true"]{border:2px solid var(--orange);background:var(--orange);color:#fff;animation:pop .2s ease}
+.seat[disabled]{cursor:default}
+.seat.taken{border:2px solid transparent;background:var(--ok-bg);color:var(--ok-ink);font-weight:600}
+.seat.you{border:2px solid var(--green);background:var(--green);color:#fff}
+@keyframes pop{50%{transform:scale(1.06)}}
+
+/* Flyer stop picker */
+.stop{background:#fff;border:2px solid var(--line);border-radius:12px;margin-bottom:8px}
+.stop.on{border-color:var(--orange);background:#fff6ee}
+.stop.taken{background:transparent;border-style:dashed;opacity:.75}
+.stop-pick,.stop-row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;padding:12px;min-width:0}
+.stop-pick > span:first-child,.stop-row > span:first-child{min-width:0}
+.stop > .tel{display:block;margin:-6px 12px 0;padding:0 0 12px;font-size:14px}
+.stop b{font-size:15px}
+.stop small{display:block;font-size:13px;color:var(--muted)}
+.stop .tag{flex:none}
+.stop.own{padding:12px;border-style:solid;margin-top:14px}
+.stop.own .own-label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.stop.own input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #c9c1ae;border-radius:10px;background:#fff}
+.stop.own small{margin-top:6px}
+.flag{display:inline-block;font-size:11px;font-weight:700;color:var(--rust);border:1px solid var(--rust);border-radius:6px;padding:0 5px;margin-left:6px;vertical-align:1px}
+.tel{display:inline-block;margin-top:2px;font-size:13px;font-weight:600;color:var(--rust)}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap;background:var(--ok-bg);color:var(--ok-ink)}
+.tag.done{background:var(--green);color:#fff}
+.radio{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #cdbf9f;margin-top:2px}
+.stop[aria-pressed="true"] .radio{border:7px solid var(--orange)}
+
+.how{margin:0 0 14px;padding-left:20px;font-size:14px;color:var(--muted)}
+.how li{margin:2px 0}
+.seat.friend[aria-pressed="true"]{background:var(--rust);border-color:var(--rust)}
+.stop .box{flex:none;width:22px;height:22px;border-radius:6px;border:2px solid #cdbf9f;margin-top:2px;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:700}
+.stop.on .box{background:var(--orange);border-color:var(--orange)}
+.fields + .fields{margin-top:10px}
+.sub-label{font-size:13px;font-weight:700;margin:14px 0 6px}
+.say{font-size:14px;background:var(--soft);border-radius:10px;padding:10px 12px;margin:12px 0 0}
+
+/* Buttons */
+.btn{display:inline-block;border:0;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;font-size:15px;padding:12px 20px;min-height:46px;text-align:center;text-decoration:none}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{background:#d9cdb6;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600}
+.btn.green{background:var(--green)}
+.nav{display:flex;gap:10px;align-items:center;margin-top:16px}
+.nav .btn:last-child{flex:1}
+
+/* Step 3 */
+.picked{background:var(--soft);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.picked b{display:block}
+.picked small{color:var(--muted);font-size:13px}
+.fields{display:flex;gap:8px}
+.fields label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+.fields input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #c9c1ae;border-radius:10px;background:#fff}
+.f-first{flex:1;min-width:0}
+.f-init{width:96px}
+.err{color:var(--rust);font-size:14px;font-weight:600;margin:8px 0 0}
+.fine{font-size:13px;color:var(--muted);margin:10px 0 0}
+
+/* Done */
+.yay{text-align:center;padding:8px 0 4px}
+.yay .big{font-size:26px;font-weight:700;color:var(--green);margin:0}
+.yay p{margin:6px 0 0}
+.info{margin:16px 0 0;padding:0;list-style:none}
+.info li{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.info li b{flex:none;width:76px;color:var(--muted);font-size:13px;padding-top:2px}
+.acts{display:grid;gap:10px;margin-top:16px}
+.copied{font-size:13px;color:var(--ok-ink);font-weight:600;text-align:center;margin:0}
+
+.burst{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}
+.burst span{position:absolute;top:-30px;color:#9fb6c9;animation:fall 2.4s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(260deg);opacity:.2}}
+@media (prefers-reduced-motion:reduce){.burst{display:none}.fade,.seat[aria-pressed="true"]{animation:none}}
+
+/* Rest of page */
+.flyer{display:flex;gap:14px;align-items:flex-start}
+.flyer button{border:0;padding:0;background:none;flex:none}
+.flyer img{width:120px;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+.flyer p{margin:0 0 8px;font-size:15px}
+.flyer .hint{font-size:13px;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:700;color:var(--rust)}
+details[open] summary::after{content:"–"}
+details ul{margin:0 0 14px;padding-left:20px}
+details li{margin:4px 0}
+dl{margin:0 0 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15px}
+dt{font-weight:600;color:var(--muted)}
+dd{margin:0}
+.all h3{font-size:15px;margin:6px 0 4px}
+.all-row{display:flex;justify-content:space-between;gap:10px;align-items:center;border-top:1px solid var(--line);padding:9px 0;font-size:14px}
+.all-row:last-child{margin-bottom:12px}
+.all-row .pick{flex:none;border:0;background:none;color:var(--rust);font-weight:700;font-size:13px;text-decoration:underline;padding:4px 0}
+
+.notice{background:#fbe3cd;color:#6b3410;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600;margin:12px 0}
+footer{padding:10px 16px 40px;font-size:14px;color:var(--muted);text-align:center}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:rgba(20,20,15,.85)}
+dialog img{max-width:96vw;max-height:86vh;display:block;border-radius:6px;margin:0 auto}
+dialog .close{display:block;margin:10px auto 0;background:#fff;color:var(--ink);border:0;border-radius:999px;padding:8px 18px;font-weight:700}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:440px){
+  .tl-row{flex-wrap:wrap;gap:6px}
+  .tl-time{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
+  .tl-time b{display:inline}
+  .tl-time small{display:inline}
+  .tl-row::before{top:22px}
+  .seats{flex:1 1 100%}
+  .seat{flex:1;width:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand"><img src="/assets/logo-cream.png" alt="Ocean Charter School"> Winter Faire 2026</div>
+    <h1>Help bring families to the Winter Faire</h1>
+    <p class="when">Faire: Sat, Dec 12 · 10am–4pm · 12870 Panama St</p>
+    <p class="thanks">Every little bit helps. It takes about a minute.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section aria-label="Sign up" class="wiz-sec">
+    <div class="card wiz" id="wiz"></div>
+  </section>
+
+  <div id="notice" class="notice" hidden></div>
+  <div id="mine"></div>
+
+  <div class="after">
+  <div class="card teambar" aria-label="How many spots are filled">
+    <div>
+      <div class="meter-label"><span>Flyer stops</span><span id="m-flyers">–</span></div>
+      <div class="meter flyers"><i id="mb-flyers"></i></div>
+    </div>
+  </div>
+
+
+  <section aria-label="More details">
+    <details>
+      <summary>See every spot</summary>
+      <div class="all" id="all"></div>
+    </details>
+    <details>
+      <summary>The flyer</summary>
+      <div class="flyer" style="margin-bottom:14px">
+        <button type="button" id="flyer-open" aria-label="See the flyer full size"><img src="/team/assets/flyer.jpg" alt="Winter Faire flyer"></button>
+        <div>
+          <p><mark class="office">Pick up flyers at the school office.</mark> The QR code opens the Faire page.</p>
+          <p class="hint">Tap the flyer to see it full size.</p>
+          <p><a href="/team/assets/Winter-Faire-Flyer.pdf" target="_blank" rel="noopener">Print your own (PDF)</a> · <a href="https://ocs-winter-faire.github.io/" target="_blank" rel="noopener">Faire page</a></p>
+        </div>
+      </div>
+    </details>
+    <details>
+      <summary>Good to know</summary>
+      <ul>
+        <li><mark class="office">Pick up flyers at the school office.</mark></li>
+        <li>Always ask before leaving or posting a flyer.</li>
+        <li>Leave 5 to 10 flyers per stop, not a big stack.</li>
+        <li>Can’t make it after all? Tap “Remove my name” on this page, or tell the Winter Faire team.</li>
+        <li>Know someone at one of the flyer stops? Tell the Winter Faire team. A friendly hello beats a cold email.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Faire facts</summary>
+      <dl>
+        <dt>When</dt><dd>Sat, Dec 12 · 10am–4pm</dd>
+        <dt>Shows</dt><dd>Student performances 9–10am</dd>
+        <dt>Where</dt><dd>12870 Panama St, Los Angeles 90066</dd>
+        <dt>Cost</dt><dd>Free to enter. Activities are paid with coins bought at the Faire.</dd>
+        <dt>What</dt><dd>Crafts from many cultures, a Snow Fairy Market, a Holiday Bazaar of handmade gifts, food and drink</dd>
+      </dl>
+    </details>
+  </section>
+  </div>
+
+</main>
+
+<footer id="foot">Questions? Message the Winter Faire team.</footer>
+
+<dialog id="flyer-dialog" aria-label="Flyer, full size">
+  <img src="/team/assets/flyer.jpg" alt="Winter Faire flyer, full size">
+  <button type="button" class="close" id="flyer-close">Close</button>
+</dialog>
+
+<div id="live" class="sr" aria-live="polite"></div><script>
+var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwo4l24K6Dx3Kix5OckRjko5stfEGDpsTIevHy3Qm0N1wzgRVQXs2mD6QZ1uFZ3SQkFJQ/exec';
+var CFG = {"vars":{"contact":"the Winter Faire team","date":"Sat, Dec 12","long_date":"Saturday, December 12","times":"10am–4pm","place":"Ocean Charter School","street":"12870 Panama St","city":"Los Angeles","postcode":"90066","address":"12870 Panama St, Los Angeles 90066","performances":"9–10am","booth_date":"Sun, Dec 6","booth_place":"Mar Vista Farmers Market","flyers_until":"Dec 6","flyers_window":"Nov 30–Dec 6","date_nocomma":"Sat Dec 12"},"words":{"load_failed":"Couldn’t load who signed up. Check your connection and refresh the page.","not_switched_on":"Sign-up isn’t switched on yet. Please try again soon, or tell {contact}.","not_through":"That didn’t go through. Check your connection and try again.","not_through_later":"That didn’t go through. Please try again in a minute.","changed":"That sign-up has changed. Tell {contact} if something looks wrong.","taken_notice":"Someone just took that spot. Please pick another.","bad_name_notice":"Use letters only: first names and the first letter of last names.","signed_up_for":"You’re signed up for {what}. ","someone_took_other":"Someone just took one of your other picks, so please choose again.","own_dup":"Someone already added that place. Try another, or pick one from the list.","own_bad":"Type the place name and street (3 to 60 letters).","own_full":"We have lots of places for now. Thank you! Pick one from the list, or send a text instead.","mine_title":"You’re signed up for","mine_done_prefix":"Done · ","mine_own":"Your own pick","mark_done":"Mark done","remove_name":"Remove my name","mine_plans":"Plans changed? Tap “Remove my name” (it works on this phone).","mine_email":"Or [email {contact}](mail) and he’ll change it for you.","mine_no_email":"Or tell {contact}.","meter_flyers_title":"Flyer stops","meter_flyers":"{n} of {total} stops taken","meter_flyers_own":" · {n} added by parents","meter_wait":"…","step_of":"Step {n} of {total}","back":"Back","choose_title":"How would you like to help?","choose_lead":"Pick one or more.","all_full_title":"Help spread the word","all_full_lead":"Every booth spot and flyer stop is taken. Thank you! You can still help by sending a text.","card_text_title":"Send a text","card_text_line":"Anytime · 1 minute · no sign-up","card_stop_title":"Take a flyer stop","card_stop_line":"Any day through {flyers_until} · about 15 minutes","card_stop_checking":"Checking stops…","card_stop_open_one":"{n} stop open · or add your own","card_stop_open_many":"{n} stops open · or add your own","card_stop_none":"Add a place near you","continue":"Continue","pick_one_or_more":"Pick one or more","continue_stop":"Continue: pick a stop","continue_text":"Continue: see the texts","share_texts":"{n} ready-made texts","share_first":"Be one of the first to share","share_count":"{n} shares so far. Keep it going!","stop_title":"Pick flyer stops near you","stop_title_none":"Add a flyer stop near you","stop_lead":"Pick one or more, or add your own place below.","stop_lead_none":"Our listed stops are all taken. Thank you! Add a place you know.","stop_lead_after":", any day through {flyers_until}.","own_label":"Know another spot? Add your own","own_label_none":"Add a place near you","own_placeholder":"Place name and street","own_help":"A café, library, shop or board you pass anyway. Ask before leaving flyers.","stop_by_parent":"Added by a parent","stop_call_first":"Call first: {phone}","stop_done_by":"Done by ","stop_you":"You","say_label":"What to say: ","next_one":"Next: {title}","next_name":"Next: your name","next_many":"Next: {n} stops","pick_or_add":"Pick or add a place","text_title":"Send a text","text_lead":"Tap Copy, then paste it into a text, group chat or post. The link shows a picture of the Faire.","copy":"Copy","copied":"Copied","copy_aria":"Copy the {label} text","im_done":"I’m done","name_title":"Who’s coming?","first_name":"first name","last_initial":"Last initial","your":"your","friends_possessive":"Friend’s","your_friend":"Your friend","friend_label":"your friend’s","name_fine":"Only first names and last initials show on this page. No email or phone needed.","sign_me_up":"Sign me up","saving":"Saving…","type_first":"Type {who} first name.","letters_only":"Use letters only in {who} first name, up to 20.","type_initial":"Type the first letter of {who} last name.","summary_flyer":"Flyer stop · {title}","thanks_text_title":"Thank you!","thanks_text_line":"Every text brings a family or two. That’s how the Faire grows.","help_another":"Help another way","in_title":"You’re in, {name}!","in_stops_one":"Thank you for taking {title}.","in_stops_many":"Thank you for taking {n} flyer stops.","done_flyer_heading_one":"Flyer stop","done_flyer_heading_many":"Flyer stops","done_label_when":"When","done_label_where":"Where","done_label_parking":"Parking","done_label_youll":"You’ll","done_label_stop":"Stop","done_label_flyers":"Flyers","done_stops_when":"Any day {flyers_window}","done_call_first":" · call first: {phone}","done_ask":"Ask at the counter before leaving them.","bring_friend":"Bring a friend","friend_copied":"Copied. Paste it in a text to a friend.","signup_else":"Sign up for something else","done_plans":"Plans change? Remove your name below from this phone","done_plans_email":", or [email {contact}](mail).","done_plans_tell":", or tell {contact}.","friend_text_stop":"I’m dropping off Winter Faire flyers for Ocean Charter. Want to take a stop too? {link}","live_signed_up":"You’re signed up. Thank you!","live_removed":"Your name is removed from {what}.","live_done":"Marked done. Thank you!","label_stop":"Flyer stop: {title}","mail_subject":"Winter Faire: change of plans","mail_body":"Hi {contact},\n\nI signed up for:\n{lines}\n\nHere’s what I need to change:\n\n"},"booth":{"show":false,"name":"Farmers Market booth","place":"Mar Vista Farmers Market","date":"2026-12-06","getting_there_title":"The booth: getting there","getting_there":["**Where:** Mar Vista Farmers Market, near Grand View Blvd and Pacific Ave. Check in at the Information Booth, or ask a crew member.","**Parking:** the lot behind (north of) Yum Yum on Venice Blvd, or Mitchell Ave between Grand View and Centinela. Not at the Post Office, the Lumber Yard or on home streets.","**Setup team:** cars must be out of the market by 8:15am. To unload inside the market, arrive by 7:45. Otherwise, use the market’s carts.","The market sets up our tent, table and chairs.","Our space is 5 × 10 feet. Keep everything inside it, and nothing in the aisle."],"shifts":[{"key":"setup","time":"7:45–9am","label":"Setup team","note":"Unload and set up the booth","from":"07:45","to":"09:00","spots":2,"setup":true,"sheet_label":"setup team 7:45-9am"},{"key":"9","time":"9–10am","note":"Market opens","from":"09:00","to":"10:00","spots":2,"sheet_label":"9-10am"},{"key":"10","time":"10–11am","from":"10:00","to":"11:00","spots":2,"sheet_label":"10-11am"},{"key":"11","time":"11am–12pm","from":"11:00","to":"12:00","spots":2,"sheet_label":"11am-12pm"},{"key":"12","time":"12–1pm","from":"12:00","to":"13:00","spots":2,"sheet_label":"12-1pm"},{"key":"13","time":"1–2pm","note":"Includes pack-up, until about 2:20","from":"13:00","to":"14:20","spots":2,"pack_up":true,"sheet_label":"1-2pm + pack-up"}],"calendar":{"button":"Add booth shift to my calendar","title_shift":"Winter Faire booth shift - Mar Vista Farmers Market","title_setup":"Winter Faire booth setup - Mar Vista Farmers Market","location":"Mar Vista Farmers Market, Grand View Blvd & Pacific Ave, Los Angeles","details":"Check in at the Information Booth. Park in the lot behind Yum Yum on Venice Blvd or on Mitchell Ave.","setup_note":"Cars out of the market by 8:15am.","pack_up_note":"Includes pack-up until about 2:20."},"card_line":"{booth_date} · 1 or 2 hours","open_one":"{n} spot open","open_many":"{n} spots open","checking":"Checking spots…","continue_label":"Continue: pick a time","step_title":"Pick your booth time","how_to":["Tap an open spot to take that hour.","Staying 2 hours? Also tap a spot in the hour right after.","Coming with a friend? Tap both spots in the same hour."],"next_label":"Next: {time}","pick_time":"Pick a time","meter":"{n} of {total} spots filled","seat_open":"Open","seat_you":"You","seat_friend":"Friend","seat_aria_open":"Open spot: {what}, {time}","seat_aria_you":"Picked: {what}, {time}","seat_aria_friend":"Picked for your friend: {what}, {time}","shift_word":"Shift","shift_long":"Booth shift","pack_up_suffix":" + pack-up","friend_suffix":", with {who}","friend_default":"a friend","summary_title":"Booth · {time}","summary_sub":"{booth_date} · {booth_place}","mine_sub":"{booth_date} · {who}","done_when":"{booth_date} · {time}","done_setup_extra":" Cars out of the market by 8:15am.","done_where":"Mar Vista Farmers Market, near Grand View Blvd and Pacific Ave. Check in at the Information Booth.","done_parking":"The lot behind Yum Yum on Venice Blvd, or Mitchell Ave. Not on home streets.","done_youll_setup":"Unload and set up. The market brings the tent, table and chairs.","done_youll_shift":"Chat with shoppers and hand out flyers. Wear layers.","done_pack_up":" At 2pm, help pack up (about 20 minutes).","done_line_only":"See you at the booth. Thank you!","done_with_stops_one":"A booth shift and a flyer stop. Thank you!","done_with_stops_many":"A booth shift and {n} flyer stops. Thank you!","done_heading":"Booth shift","friend_text":"I signed up for a shift at the Ocean Charter Winter Faire booth at the Mar Vista Farmers Market, {booth_date}. Want to take one with me? {link}"},"rows":[{"key":"setup","time":"7:45–9am","label":"Setup team","note":"Unload and set up the booth","seats":["booth-setup-a","booth-setup-b"],"start":"20261206T154500Z","end":"20261206T170000Z","setup":true,"packUp":false,"sheetLabel":"setup team 7:45-9am"},{"key":"9","time":"9–10am","label":"","note":"Market opens","seats":["booth-9-a","booth-9-b"],"start":"20261206T170000Z","end":"20261206T180000Z","setup":false,"packUp":false,"sheetLabel":"9-10am"},{"key":"10","time":"10–11am","label":"","note":"","seats":["booth-10-a","booth-10-b"],"start":"20261206T180000Z","end":"20261206T190000Z","setup":false,"packUp":false,"sheetLabel":"10-11am"},{"key":"11","time":"11am–12pm","label":"","note":"","seats":["booth-11-a","booth-11-b"],"start":"20261206T190000Z","end":"20261206T200000Z","setup":false,"packUp":false,"sheetLabel":"11am-12pm"},{"key":"12","time":"12–1pm","label":"","note":"","seats":["booth-12-a","booth-12-b"],"start":"20261206T200000Z","end":"20261206T210000Z","setup":false,"packUp":false,"sheetLabel":"12-1pm"},{"key":"13","time":"1–2pm","label":"","note":"Includes pack-up, until about 2:20","seats":["booth-13-a","booth-13-b"],"start":"20261206T210000Z","end":"20261206T222000Z","setup":false,"packUp":true,"sheetLabel":"1-2pm + pack-up"}],"stops":[{"id":"stop-mvlibrary","title":"Mar Vista Library","addr":"12006 Venice Blvd","note":"","phone":""},{"id":"stop-goodgirl","title":"Good Girl Books","addr":"12444 Venice Blvd","note":"","phone":""},{"id":"stop-mvrec","title":"Mar Vista Rec Center","addr":"11430 Woodbine St","note":"","phone":""},{"id":"stop-alanas","title":"Alana’s Coffee Roasters","addr":"12511 Venice Blvd","note":"","phone":""},{"id":"stop-timetravel","title":"Mar Vista Time Travel Mart","addr":"12515 Venice Blvd","note":"","phone":""},{"id":"stop-delrey","title":"Del Rey Park","addr":"4601 Alla Rd, at Glencoe Ave","note":"The public board, if there is one","phone":""},{"id":"stop-playavista","title":"Playa Vista Library","addr":"6400 Playa Vista Dr","note":"","phone":""},{"id":"stop-culverlib","title":"Culver City Library","addr":"4975 Overland Ave, Culver City","note":"","phone":""}],"allowOwn":true,"say":"“Hi, I’m a parent at {place} on Panama Street. We’re having our free Winter Faire on {long_date}. Could I leave a few flyers here, or put one up on your board?”","pickup":{"note":"Pick up flyers at the school office.","short":"Flyers are in the school office","grab":"Grab flyers from the school office","done":"Pick them up at the school office."},"boxes":{"all_spots_title":"See every spot","all_spots_flyers":"Flyer stops · {flyers_window}","all_spots_pick":"Pick this","all_spots_parent":"(added by a parent)","all_spots_booth":"Farmers Market booth · {booth_date}","flyer_title":"The flyer","flyer_text":"The QR code opens the Faire page.","flyer_hint":"Tap the flyer to see it full size.","flyer_pdf_link":"Print your own (PDF)","flyer_page_link":"Faire page","flyer_image":"/team/assets/flyer.jpg","flyer_image_alt":"Winter Faire flyer","flyer_image_alt_big":"Winter Faire flyer, full size","flyer_dialog_label":"Flyer, full size","flyer_open_label":"See the flyer full size","flyer_close":"Close","flyer_pdf":"/team/assets/Winter-Faire-Flyer.pdf","tips_title":"Good to know","facts_title":"Faire facts"},"texts":[{"label":"Friends and family","text":"Our school's Winter Faire is {date}, {times} in Del Rey. It's free, with handmade gifts, crafts, food, and things for kids to do. ❄️"},{"label":"Neighbors and group chats","text":"Free Winter Faire at {place}, {street}. {date}, {times}. Holiday gifts, crafts, food, and activities for kids."},{"label":"Ask someone to pass it on","text":"Could you share this with your parent groups? Free Winter Faire at {place}, {date}, {times}. Thank you!"},{"label":"Reminder, Dec 7–11","text":"Reminder: the Ocean Charter Winter Faire is this Saturday, {times}. Free to get in. Handmade gifts, food, and a fun day for kids. ❄️"}],"shareLink":"https://ocs-winter-faire.github.io","pageLink":"https://ocs-winter-faire.github.io/team/","contactEmail":"winterfaire@oceancs.org","footerWithEmail":"Questions or a change of plans? Email {contact} at","footerNoEmail":"Questions? Message {contact}."};
+
+/* ===== Content (comes from content/team.yml; edit it there) ===== */
+var V = CFG.vars, W = CFG.words, B = CFG.booth, P = CFG.pickup, BX = CFG.boxes;
+var PAGE_LINK = CFG.pageLink.replace(/^https?:\/\//, '').replace(/\/$/, '');
+var CONTACT_EMAIL = CFG.contactEmail || ''; // For changes of plans. Empty = hidden.
+var SHORT_LINK = CFG.shareLink;
+
+// Fills {words} from the Faire facts, then from the extra values given.
+function fmt(s, o) {
+  return String(s == null ? '' : s).replace(/\{(\w+)\}/g, function (m, k) { return o && k in o ? o[k] : (k in V ? V[k] : m); });
+}
+function w(key, o) { return fmt(W[key], o); }
+function bk(key, o) { return fmt(B[key], o); }
+
+// Booth shifts. Turned on or off with booth.show in team.yml.
+var BOOTH_OPEN = !!B.show;
+var BOOTH_ROWS = CFG.rows;
+
+var STOPS = CFG.stops;
+STOPS.forEach(function (s) { s.detail = s.addr + (s.note ? ' · ' + s.note : ''); });
+function mapUrl(st) {
+  var q = st.addr.replace(/, at .*/, '') + (/Culver City/.test(st.addr) ? ', CA' : ', Los Angeles, CA');
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(st.title + ', ' + q);
+}
+
+var SAY = fmt(CFG.say);
+
+// Ready-made texts (also on the old share page). Each ends with the Faire link.
+var TEXTS = CFG.texts.map(function (t) { return { label: fmt(t.label), text: fmt(t.text) }; });
+
+/* ===== State ===== */
+var DEMO = /[?&]demo=1/.test(location.search);
+var CONNECTED = DEMO || /^https:\/\/script\.google(usercontent)?\.com\//.test(SCRIPT_URL);
+var taskState = {};      // id -> {name, done}
+var shareCount = null;   // how many times texts were copied (each text once per phone)
+var loaded = false;
+var busy = false;
+var wiz = { step: 0, kinds: [], booth: [], stops: [], own: '', done: null };
+
+function store(key, val) {
+  try {
+    if (val === undefined) return JSON.parse(localStorage.getItem(key) || 'null');
+    localStorage.setItem(key, JSON.stringify(val));
+  } catch (e) { return null; }
+}
+function mine() { return store('wf-team-mine') || {}; }
+function setMine(m) { store('wf-team-mine', m); }
+function newToken() {
+  var a = new Uint8Array(16);
+  crypto.getRandomValues(a);
+  return Array.prototype.map.call(a, function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+}
+
+/* ===== Lookups ===== */
+function rowOf(id) { for (var i = 0; i < BOOTH_ROWS.length; i++) if (BOOTH_ROWS[i].seats.indexOf(id) > -1) return i; return -1; }
+function stopOf(id) {
+  for (var i = 0; i < STOPS.length; i++) if (STOPS[i].id === id) return STOPS[i];
+  var t = taskState[id];
+  return /^own-/.test(id) && t && t.place ? { id: id, title: t.place, addr: '', detail: w('stop_by_parent'), own: true } : null;
+}
+// Places parents added themselves, oldest first (the Sheet keeps them in order).
+function ownStops() { return Object.keys(taskState).filter(function (id) { return /^own-/.test(id) && taskState[id].place; }).map(stopOf); }
+function labelOf(id) {
+  var r = rowOf(id);
+  if (r > -1) { var row = BOOTH_ROWS[r]; return (row.label ? row.label + ', ' : bk('shift_long') + ', ') + row.time; }
+  var s = stopOf(id); return s ? w('label_stop', { title: s.title }) : id;
+}
+function taken(id) { return !!(taskState[id] && taskState[id].name); }
+function isMine(id) { return taken(id) && !!mine()[id]; }
+function known(id) { return rowOf(id) > -1 || !!stopOf(id); }
+function boothIds() { var a = []; BOOTH_ROWS.forEach(function (r) { a = a.concat(r.seats); }); return a; }
+function order(id) { var r = rowOf(id), i = STOPS.indexOf(stopOf(id)); return r > -1 ? r : i > -1 ? 100 + i : 1000; }
+
+/* ===== Talking to the Sheet ===== */
+function api(body) {
+  if (DEMO) return demoApi(body);
+  var opts = body ? { method: 'POST', body: JSON.stringify(body) } : {};
+  return fetch(SCRIPT_URL, opts).then(function (r) { return r.json(); });
+}
+
+// Pretend Sheet for testing (add ?demo=1 to the address). Lives in this browser only.
+function demoApi(body) {
+  if (body && body.action === 'share') {
+    var n = (store('wf-team-demo-shares') || 0) + 1; store('wf-team-demo-shares', n);
+    return Promise.resolve({ ok: true, shares: n });
+  }
+  var db = store('wf-team-demo') || {};
+  var res = { ok: true, shares: store('wf-team-demo-shares') || 0 };
+  function nm() { return body.first.charAt(0).toUpperCase() + body.first.slice(1) + ' ' + body.initial.toUpperCase() + '.'; }
+  if (body && body.action === 'own') {
+    var want = body.place.replace(/\s+/g, ' ').trim().toLowerCase();
+    if (Object.keys(db).some(function (k) { return db[k].place && db[k].place.toLowerCase() === want; })) res = { ok: false, error: 'dup' };
+    else {
+      res.id = 'own-' + newToken().slice(0, 8);
+      db[res.id] = { place: body.place.replace(/\s+/g, ' ').trim(), name: nm(), done: false, key: body.token };
+    }
+  } else if (body) {
+    var row = db[body.id] || { name: '', done: false };
+    if (body.action === 'claim') {
+      if (row.name) res = { ok: false, error: 'taken' };
+      else row = { name: nm(), done: false, key: body.token };
+    } else if (row.key !== body.token) res = { ok: false, error: 'not-yours' };
+    else if (body.action === 'release') row = row.place ? null : { name: '', done: false };
+    else if (body.action === 'done') row.done = true;
+    if (row) db[body.id] = row; else delete db[body.id];
+  }
+  if (body) store('wf-team-demo', db);
+  res.tasks = {};
+  Object.keys(db).forEach(function (k) { res.tasks[k] = { name: db[k].name, done: db[k].done }; if (db[k].place) res.tasks[k].place = db[k].place; });
+  return new Promise(function (ok) { setTimeout(function () { ok(res); }, 400); });
+}
+
+function load() {
+  if (!CONNECTED) { loaded = true; renderAll(); return; }
+  api(null).then(function (r) {
+    if (!r || !r.ok) throw new Error();
+    taskState = r.tasks || {}; loaded = true;
+    if (typeof r.shares === 'number') shareCount = r.shares;
+    hideNotice(); renderAll();
+  }).catch(function () {
+    loaded = true;
+    showNotice(w('load_failed'));
+    renderAll();
+  });
+}
+
+/* ===== Helpers ===== */
+function el(tag, attrs, kids) {
+  var n = document.createElement(tag);
+  if (attrs) Object.keys(attrs).forEach(function (k) {
+    var v = attrs[k];
+    if (v === null || v === undefined || v === false) return;
+    if (k === 'text') n.textContent = v;
+    else if (k === 'class') n.className = v;
+    else if (k === 'html') n.innerHTML = v;
+    else if (k.slice(0, 2) === 'on') n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v === true ? '' : v);
+  });
+  (kids || []).forEach(function (c) { if (c) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+  return n;
+}
+// Turns "[words](mail)" in a sentence into a link. Only the names given in "links" can be linked.
+function rich(str, links) {
+  var out = [], re = /\[([^\]]+)\]\((\w+)\)/g, last = 0, m;
+  while ((m = re.exec(str))) {
+    if (m.index > last) out.push(str.slice(last, m.index));
+    out.push(links && links[m[2]] ? el('a', { href: links[m[2]], text: m[1] }) : m[1]);
+    last = re.lastIndex;
+  }
+  if (last < str.length) out.push(str.slice(last));
+  return out;
+}
+function showNotice(msg) {
+  var n = document.getElementById('notice');
+  n.textContent = msg; n.hidden = false;
+  n.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+function hideNotice() { document.getElementById('notice').hidden = true; }
+function say(msg) { document.getElementById('live').textContent = msg; }
+
+var ICON_TENT = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#fbe3cd"/><path d="M8 22 24 11l16 11z" fill="#DE884A"/><path d="M8 22h32v3H8z" fill="#932B20"/><path d="M12 25v13M36 25v13" stroke="#35451B" stroke-width="2.5" stroke-linecap="round"/><rect x="15" y="30" width="18" height="4" rx="1" fill="#35451B"/></svg>';
+var ICON_FLYER = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#e6ecd9"/><rect x="13" y="9" width="22" height="30" rx="2" fill="#fff" stroke="#35451B" stroke-width="2"/><rect x="17" y="13" width="14" height="9" rx="1" fill="#DE884A"/><path d="M17 26h14M17 30h10M17 34h8" stroke="#932B20" stroke-width="2" stroke-linecap="round"/></svg>';
+
+var ICON_TEXT = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#f6efe0"/><path d="M10 14a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4H22l-7 6v-6h-1a4 4 0 0 1-4-4z" fill="#fff" stroke="#932B20" stroke-width="2" stroke-linejoin="round"/><path d="M16 18h16M16 23h10" stroke="#DE884A" stroke-width="2.5" stroke-linecap="round"/></svg>';
+
+/* ===== Render: everything ===== */
+function renderAll() { renderMeters(); renderMine(); renderWiz(); renderAllSpots(); renderFooter(); }
+
+function renderMeters() {
+  var ff = STOPS.filter(function (s) { return taken(s.id); }).length, oc = ownStops().length;
+  var wait = CONNECTED && !loaded;
+  if (BOOTH_OPEN) {
+    var bt = boothIds(), bf = bt.filter(taken).length;
+    document.getElementById('m-booth').textContent = wait ? w('meter_wait') : bk('meter', { n: bf, total: bt.length });
+    document.getElementById('mb-booth').style.width = (bt.length ? 100 * bf / bt.length : 0) + '%';
+  }
+  document.getElementById('m-flyers').textContent = wait ? w('meter_wait') : w('meter_flyers', { n: ff, total: STOPS.length }) + (oc ? w('meter_flyers_own', { n: oc }) : '');
+  document.getElementById('mb-flyers').style.width = (STOPS.length ? 100 * ff / STOPS.length : 0) + '%';
+}
+
+function renderMine() {
+  var box = document.getElementById('mine'); box.innerHTML = '';
+  var ids = Object.keys(mine()).filter(function (id) { return known(id) && isMine(id); });
+  if (!ids.length) return;
+  var card = el('div', { class: 'card mylist' }, [el('h3', { text: w('mine_title') })]);
+  ids.sort(function (a, b) { return order(a) - order(b); }).forEach(function (id) {
+    var s = taskState[id] || {}, st = stopOf(id);
+    card.appendChild(el('div', { class: 'myrow' }, [
+      el('div', null, [el('b', { text: labelOf(id) }), el('small', { text: (s.done ? w('mine_done_prefix') : '') + (st ? st.addr || w('mine_own') : bk('mine_sub', { who: s.name })) })]),
+      el('div', { class: 'myacts' }, [
+        st && !s.done ? el('button', { type: 'button', class: 'linkbtn', text: w('mark_done'), onclick: function () { act('done', id); } }) : null,
+        el('button', { type: 'button', class: 'linkbtn', text: w('remove_name'), onclick: function () { act('release', id); } })
+      ])
+    ]));
+  });
+  card.appendChild(el('p', { class: 'fine' }, [w('mine_plans') + ' '].concat(
+    CONTACT_EMAIL ? rich(w('mine_email'), { mail: changeMail(ids) }) : [w('mine_no_email')]
+  )));
+  box.appendChild(card);
+}
+
+/* ===== Render: the steps ===== */
+// Steps depend on what people pick: choose -> booth time? -> flyer stop? -> name.
+function flow() {
+  var f = ['choose'];
+  if (wiz.kinds.indexOf('text') > -1) f.push('text');
+  if (wiz.kinds.indexOf('booth') > -1) f.push('booth');
+  if (wiz.kinds.indexOf('stop') > -1) f.push('stop');
+  if (wiz.kinds.indexOf('booth') > -1 || wiz.kinds.indexOf('stop') > -1) f.push('name');
+  return f;
+}
+function totalSteps() { return wiz.kinds.length ? flow().length : 3; }
+function picks() { return wiz.booth.concat(wiz.stops); }
+
+function renderWiz() {
+  var box = document.getElementById('wiz');
+  var draft = {};
+  box.querySelectorAll('input').forEach(function (i) { draft[i.id] = i.value; });
+  box.innerHTML = '';
+  // Only the sign-up shows while choosing; the extras show after signing up.
+  document.body.setAttribute('data-view', wiz.done ? 'done' : 'flow');
+  var f = flow(), total = totalSteps();
+  box.appendChild(el('div', { class: 'steps', 'aria-hidden': 'true' }, Array.apply(null, Array(total)).map(function (_, n) {
+    return el('span', { class: (wiz.done || n <= wiz.step) ? 'on' : '' });
+  })));
+  var cur = f[wiz.step] || 'choose';
+  var body = wiz.done ? stepDone() : cur === 'choose' ? stepChoose() : cur === 'booth' ? stepBooth() : cur === 'stop' ? stepStop() : cur === 'text' ? stepText() : stepName();
+  if (wiz.animate) body.className = 'fade';
+  box.appendChild(body);
+  wiz.animate = false;
+  Object.keys(draft).forEach(function (id) { var i = document.getElementById(id); if (i) i.value = draft[id]; });
+}
+
+function stepOf() { var t = totalSteps(); return el('p', { class: 'step-of', text: w('step_of', { n: wiz.step + 1, total: t }) }); }
+
+function go(step) {
+  wiz.step = step; wiz.animate = true; hideNotice(); renderWiz();
+  document.getElementById('wiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  var f = document.getElementById('w-first'); if (f) f.focus({ preventScroll: true });
+}
+function next() { go(wiz.step + 1); }
+function back() { go(Math.max(0, wiz.step - 1)); }
+
+function navRow(label, enabled, onNext) {
+  return el('div', { class: 'nav' }, [
+    wiz.step > 0 ? el('button', { type: 'button', class: 'btn ghost', text: w('back'), onclick: back }) : null,
+    el('button', { type: 'button', class: 'btn', disabled: !enabled, text: label, onclick: onNext })
+  ]);
+}
+
+function toggleKind(k) {
+  var i = wiz.kinds.indexOf(k);
+  if (i > -1) wiz.kinds.splice(i, 1); else wiz.kinds.push(k);
+  wiz.textOff = k === 'text' && i > -1;
+  wiz.kinds.sort(); // 'booth' before 'stop'
+  if (wiz.kinds.indexOf('booth') < 0) wiz.booth = [];
+  if (wiz.kinds.indexOf('stop') < 0) { wiz.stops = []; wiz.own = ''; }
+  renderWiz();
+}
+
+function stepChoose() {
+  var bOpen = boothIds().filter(function (id) { return !taken(id); }).length;
+  var sOpen = STOPS.filter(function (s) { return !taken(s.id); }).length;
+  var wait = CONNECTED && !loaded;
+  function card(k, icon, title, badge, meta, open) {
+    var on = wiz.kinds.indexOf(k) > -1;
+    return el('button', { type: 'button', class: 'choice', 'aria-pressed': on ? 'true' : 'false', onclick: function () { toggleKind(k); } }, [
+      el('span', { html: icon }),
+      el('span', { class: 'choice-body' }, [
+        el('b', null, [title, badge ? el('span', { class: 'badge', text: badge }) : null]),
+        el('span', { class: 'meta' }, Array.isArray(meta) ? meta : [meta])
+      ]),
+      el('span', { class: 'check', 'aria-hidden': 'true', text: on ? '✓' : '' }),
+      el('span', { class: 'open-row' }, [el('span', { class: 'open' + (k === 'text' ? ' share-pill' : ''), text: open })])
+    ]);
+  }
+  // When every booth spot is taken, the booth disappears. Flyer stops always stay:
+  // parents can add a place of their own.
+  var boothFull = !BOOTH_OPEN || (loaded && !bOpen), stopsFull = false;
+  if (boothFull || stopsFull) wiz.kinds = wiz.kinds.filter(function (k) { return !(k === 'booth' && boothFull) && !(k === 'stop' && stopsFull); });
+  var allFull = boothFull && stopsFull;
+  if (allFull && !wiz.kinds.length && !wiz.textOff) wiz.kinds = ['text'];
+  var n = wiz.kinds.length;
+  return el('div', null, [
+    stepOf(),
+    el('h2', { text: allFull ? w('all_full_title') : w('choose_title') }),
+    el('p', { class: 'lead', text: allFull ? w('all_full_lead') : w('choose_lead') }),
+    card('text', ICON_TEXT, w('card_text_title'), null,
+      w('card_text_line'),
+      shareLine()),
+    stopsFull ? null : card('stop', ICON_FLYER, w('card_stop_title'), null,
+      [w('card_stop_line'), el('br'), el('mark', { class: 'office', text: fmt(P.short) })],
+      wait ? w('card_stop_checking') : sOpen ? w(sOpen === 1 ? 'card_stop_open_one' : 'card_stop_open_many', { n: sOpen }) : w('card_stop_none')),
+    boothFull ? null : card('booth', ICON_TENT, fmt(B.name), null,
+      bk('card_line'),
+      wait ? bk('checking') : bk(bOpen === 1 ? 'open_one' : 'open_many', { n: bOpen })),
+    navRow(n > 1 ? w('continue') : n === 0 ? w('pick_one_or_more') : { booth: bk('continue_label'), stop: w('continue_stop'), text: w('continue_text') }[wiz.kinds[0]], n > 0, next)
+  ]);
+}
+
+function mineIn(ri) { return BOOTH_ROWS[ri].seats.filter(isMine).length; }
+function toggleSeat(id) {
+  var r = rowOf(id);
+  var i = wiz.booth.indexOf(id);
+  if (i > -1) { wiz.booth.splice(i, 1); renderWiz(); return; }
+  // Up to two hours side by side; both spots in an hour = you and a friend.
+  var others = wiz.booth.filter(function (s) { return rowOf(s) !== r; });
+  var adj = others.filter(function (s) { return Math.abs(rowOf(s) - r) === 1; });
+  var keepRow = adj.length ? rowOf(adj[adj.length - 1]) : -1;
+  wiz.booth = others.filter(function (s) { return rowOf(s) === keepRow; })
+    .concat(wiz.booth.filter(function (s) { return rowOf(s) === r; }), [id]);
+  renderWiz();
+}
+// Which picked seats go under the friend's name: the second spot in an hour.
+function friendSeats() {
+  var out = [];
+  BOOTH_ROWS.forEach(function (row, ri) {
+    var p = row.seats.filter(function (id) { return wiz.booth.indexOf(id) > -1; });
+    if (mineIn(ri)) out = out.concat(p);
+    else if (p.length === 2) out.push(p[1]);
+  });
+  return out;
+}
+function needFriend() { return friendSeats().length > 0; }
+// ", with a friend" or ", with a friend 9–10am" when the friend stays only part of the time.
+function withFriend(name) {
+  var fr = []; friendSeats().map(rowOf).forEach(function (r) { if (fr.indexOf(r) < 0) fr.push(r); });
+  if (!fr.length) return '';
+  fr.sort(function (a, b) { return a - b; });
+  return bk('friend_suffix', { who: name || bk('friend_default') }) + (fr.length === selRows().length ? '' : ' (' + timeFor(fr).replace(B.pack_up_suffix, '') + ')');
+}
+
+function stepBooth() {
+  var wait = CONNECTED && !loaded;
+  var fs = friendSeats();
+  var tl = el('div', { class: 'tl' });
+  BOOTH_ROWS.forEach(function (row, ri) {
+    var seats = row.seats.map(function (id) {
+      var s = taskState[id] || {};
+      if (isMine(id)) return el('button', { type: 'button', class: 'seat you', disabled: true, text: bk('seat_you') });
+      if (taken(id)) return el('button', { type: 'button', class: 'seat taken', disabled: true, text: s.name });
+      if (wait) return el('button', { type: 'button', class: 'seat', disabled: true, text: w('meter_wait') });
+      var on = wiz.booth.indexOf(id) > -1, fr = fs.indexOf(id) > -1;
+      return el('button', { type: 'button', class: 'seat' + (fr ? ' friend' : ''), 'aria-pressed': on ? 'true' : 'false',
+        'aria-label': bk(on ? (fr ? 'seat_aria_friend' : 'seat_aria_you') : 'seat_aria_open', { what: row.label || bk('shift_word'), time: row.time }),
+        text: on ? (fr ? bk('seat_friend') : bk('seat_you')) : bk('seat_open'), onclick: function () { toggleSeat(id); } });
+    });
+    var sub = [row.label, row.note].filter(Boolean).join(' · ');
+    tl.appendChild(el('div', { class: 'tl-row' + (row.seats.every(taken) ? ' full' : '') }, [
+      el('div', { class: 'tl-time' }, [el('b', { text: row.time }), sub ? el('small', { text: sub }) : null]),
+      el('div', { class: 'seats' }, seats)
+    ]));
+  });
+  var n = wiz.booth.length;
+  return el('div', null, [
+    stepOf(),
+    el('h2', { text: bk('step_title') }),
+    el('ul', { class: 'how' }, B.how_to.map(function (t) { return el('li', { text: fmt(t) }); })),
+    tl,
+    navRow(n ? bk('next_label', { time: selTime() + withFriend() }) : bk('pick_time'), n > 0, next)
+  ]);
+}
+
+function selRows() { var u = []; wiz.booth.map(rowOf).forEach(function (r) { if (u.indexOf(r) < 0) u.push(r); }); return u.sort(function (a, b) { return a - b; }); }
+function timeFor(rs) {
+  if (!rs.length) return '';
+  var t = rs.length === 1 ? BOOTH_ROWS[rs[0]].time
+    : BOOTH_ROWS[rs[0]].time.split('–')[0] + '–' + BOOTH_ROWS[rs[rs.length - 1]].time.split('–')[1];
+  if (BOOTH_ROWS[rs[rs.length - 1]].packUp) t += B.pack_up_suffix;
+  return t;
+}
+function selTime() { return timeFor(selRows()); }
+
+function stepStop() {
+  var list = el('div');
+  var wait = CONNECTED && !loaded;
+  STOPS.forEach(function (st) {
+    var s = taskState[st.id] || {};
+    var on = wiz.stops.indexOf(st.id) > -1;
+    var info = el('span', null, [
+      el('b', { text: st.title }),
+      el('small', { text: st.detail })
+    ]);
+    if (taken(st.id)) {
+      list.appendChild(el('div', { class: 'stop taken' }, [el('div', { class: 'stop-row' }, [info, el('span', { class: 'tag' + (s.done ? ' done' : ''), text: (s.done ? w('stop_done_by') : '') + (isMine(st.id) ? w('stop_you') : s.name) })])]));
+    } else {
+      list.appendChild(el('div', { class: 'stop' + (on ? ' on' : '') }, [
+        el('button', { type: 'button', class: 'stop-pick', 'aria-pressed': on ? 'true' : 'false', disabled: wait,
+          onclick: function () { var i = wiz.stops.indexOf(st.id); if (i > -1) wiz.stops.splice(i, 1); else wiz.stops.push(st.id); renderWiz(); } },
+          [info, el('span', { class: 'box', 'aria-hidden': 'true', text: on ? '✓' : '' })]),
+        st.phone ? el('a', { class: 'tel', href: 'tel:+1' + st.phone.replace(/\D/g, ''), text: w('stop_call_first', { phone: st.phone }) }) : null
+      ]));
+    }
+  });
+  // Places other parents added: shown as taken so nobody doubles up.
+  ownStops().forEach(function (st) {
+    var s = taskState[st.id] || {};
+    list.appendChild(el('div', { class: 'stop taken' }, [el('div', { class: 'stop-row' }, [
+      el('span', null, [el('b', { text: st.title }), el('small', { text: st.detail })]),
+      el('span', { class: 'tag' + (s.done ? ' done' : ''), text: (s.done ? w('stop_done_by') : '') + (isMine(st.id) ? w('stop_you') : s.name) })
+    ])]));
+  });
+  var sOpen = STOPS.filter(function (s) { return !taken(s.id); }).length;
+  var ownBox = CFG.allowOwn ? el('div', { class: 'stop own' + (ownPlace() ? ' on' : '') }, [
+    el('label', { for: 'w-own', class: 'own-label', text: sOpen ? w('own_label') : w('own_label_none') }),
+    el('input', { id: 'w-own', maxlength: '60', autocomplete: 'off', autocapitalize: 'words', disabled: wait,
+      placeholder: w('own_placeholder'), value: wiz.own || null, oninput: function (e) { wiz.own = e.target.value; updateStopNav(); } }),
+    el('small', { text: w('own_help') })
+  ]) : null;
+  return el('div', null, [
+    stepOf(),
+    el('h2', { text: sOpen ? w('stop_title') : w('stop_title_none') }),
+    el('p', { class: 'lead' }, [(sOpen ? w('stop_lead') : w('stop_lead_none')) + ' ', el('mark', { class: 'office', text: fmt(P.grab) }), w('stop_lead_after')]),
+    list,
+    ownBox,
+    el('p', { class: 'say' }, [el('b', { text: w('say_label') }), SAY]),
+    stopNav()
+  ]);
+}
+function ownPlace() { if (!CFG.allowOwn) return ''; var p = (wiz.own || '').replace(/\s+/g, ' ').trim(); return p.length >= 3 ? p : ''; }
+function stopNavLabel() {
+  var n = wiz.stops.length + (ownPlace() ? 1 : 0);
+  var one = wiz.stops.length ? w('next_one', { title: stopOf(wiz.stops[0]).title }) : w('next_name');
+  return { n: n, label: n === 1 ? one : n ? w('next_many', { n: n }) : w('pick_or_add') };
+}
+function stopNav() {
+  var s = stopNavLabel(), row = navRow(s.label, s.n > 0, next);
+  row.lastChild.id = 'stop-next';
+  return row;
+}
+function updateStopNav() {
+  var b = document.getElementById('stop-next'); if (!b) return;
+  var s = stopNavLabel(); b.textContent = s.label; b.disabled = s.n === 0;
+  var box = document.querySelector('.stop.own'); if (box) box.classList.toggle('on', !!ownPlace());
+}
+
+function stepText() {
+  var box = el('div');
+  TEXTS.forEach(function (m, i) {
+    var btn = el('button', { type: 'button', class: 'btn small', text: w('copy'), 'aria-label': w('copy_aria', { label: m.label.toLowerCase() }) });
+    btn.addEventListener('click', function () { copyText(m.text + '\n' + SHORT_LINK, btn, i); });
+    box.appendChild(el('div', { class: 'msg' }, [
+      el('p', { class: 'msg-label', text: m.label }),
+      el('p', { class: 'msg-text' }, [m.text + '\n', el('span', { class: 'lnk', text: SHORT_LINK })]),
+      btn
+    ]));
+  });
+  var last = flow()[wiz.step + 1] !== 'name';
+  return el('div', null, [
+    stepOf(),
+    el('h2', { text: w('text_title') }),
+    el('p', { class: 'open share-pill', style: 'margin:0 0 10px', text: shareLine() }),
+    el('p', { class: 'lead', text: w('text_lead') }),
+    box,
+    navRow(last ? w('im_done') : w('next_name'), true, last ? function () {
+      wiz.done = { first: '', booth: null, stops: [], textOnly: true }; wiz.animate = true; renderAll();
+      document.getElementById('wiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } : next)
+  ]);
+}
+
+// "23 shares so far. Keep it going!" Below 10, invite people to be first.
+function shareLine() {
+  if (shareCount === null) return w('share_texts', { n: TEXTS.length });
+  return shareCount < 10 ? w('share_first') : w('share_count', { n: shareCount });
+}
+function updateShareLines() { document.querySelectorAll('.share-pill').forEach(function (e) { e.textContent = shareLine(); }); }
+function countShare(i) {
+  var done = store('wf-shared') || {};
+  if (done[i] || !CONNECTED) return;      // each text counts once per phone
+  done[i] = 1; store('wf-shared', done);
+  if (shareCount !== null) { shareCount++; updateShareLines(); }
+  api({ action: 'share', id: 'text-' + (i + 1) }).then(function (r) {
+    if (r && r.ok && typeof r.shares === 'number') { shareCount = r.shares; updateShareLines(); }
+  }).catch(function () {});
+}
+
+function copyText(text, btn, i) {
+  countShare(i);
+  function ok() { btn.textContent = w('copied'); say(w('copied')); setTimeout(function () { btn.textContent = w('copy'); }, 1800); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(ok, function () { if (fallbackCopy(text)) ok(); });
+  else if (fallbackCopy(text)) ok();
+}
+function fallbackCopy(text) {
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'absolute'; ta.style.left = '-9999px';
+  document.body.appendChild(ta); ta.select();
+  var done = false;
+  try { done = document.execCommand('copy'); } catch (e) {}
+  document.body.removeChild(ta);
+  return done;
+}
+
+function nameFields(pre, who) {
+  return el('div', { class: 'fields' }, [
+    el('div', { class: 'f-first' }, [
+      el('label', { for: pre + 'first', text: (who ? W.friends_possessive + ' ' : '') + w('first_name') }),
+      el('input', { id: pre + 'first', autocomplete: who ? 'off' : 'given-name', maxlength: '20', autocapitalize: 'words' })
+    ]),
+    el('div', { class: 'f-init' }, [
+      el('label', { for: pre + 'init', text: w('last_initial') }),
+      el('input', { id: pre + 'init', maxlength: '1', autocapitalize: 'characters', autocomplete: 'off' })
+    ])
+  ]);
+}
+function readName(pre, who) {
+  var first = document.getElementById(pre + 'first').value.trim().replace(/\s+/g, ' ');
+  var initial = document.getElementById(pre + 'init').value.trim();
+  if (!first) return { err: w('type_first', { who: who }) };
+  if (!/^[\p{L}][\p{L} '\-]{0,19}$/u.test(first)) return { err: w('letters_only', { who: who }) };
+  if (!/^\p{L}$/u.test(initial)) return { err: w('type_initial', { who: who }) };
+  return { first: first, initial: initial };
+}
+function stopLine(st) {
+  return el('div', { style: 'margin-top:8px' }, [
+    el('b', { text: w('summary_flyer', { title: st.title }) }),
+    el('small', null, [el('a', { href: mapUrl(st), target: '_blank', rel: 'noopener', text: st.addr }), st.note ? ' · ' + st.note : '']),
+    st.phone ? el('div', null, [el('a', { class: 'tel', href: 'tel:+1' + st.phone.replace(/\D/g, ''), text: w('stop_call_first', { phone: st.phone }) })]) : null
+  ]);
+}
+
+function stepName() {
+  var err = el('p', { class: 'err', id: 'w-err', hidden: true });
+  var friend = needFriend();
+  var summary = el('div', { class: 'picked' }, [
+    wiz.booth.length ? el('div', null, [el('b', { text: bk('summary_title', { time: selTime() + withFriend() }) }), el('small', { text: bk('summary_sub') })]) : null
+  ].concat(wiz.stops.map(function (id) { return stopLine(stopOf(id)); }),
+    ownPlace() ? [el('div', { style: 'margin-top:8px' }, [el('b', { text: w('summary_flyer', { title: ownPlace() }) }), el('small', { text: w('mine_own') })])] : []));
+  var form = el('form', { novalidate: true, oninput: function () { err.hidden = true; }, onsubmit: function (e) {
+    e.preventDefault();
+    var me = readName('w-', W.your), fr = friend ? readName('w-f', W.friend_label) : null;
+    var bad = me.err || (fr && fr.err);
+    if (bad) { err.textContent = bad; err.hidden = false; return; }
+    claimAll(me, fr);
+  } }, [
+    nameFields('w-', ''),
+    friend ? el('p', { class: 'sub-label', text: w('your_friend') }) : null,
+    friend ? nameFields('w-f', 'friend') : null,
+    err,
+    el('p', { class: 'fine', text: w('name_fine') }),
+    el('div', { class: 'nav' }, [
+      el('button', { type: 'button', class: 'btn ghost', text: w('back'), onclick: back }),
+      el('button', { type: 'submit', class: 'btn', disabled: busy, text: busy ? w('saving') : w('sign_me_up') })
+    ])
+  ]);
+  return el('div', null, [stepOf(), el('h2', { text: w('name_title') }), summary, form]);
+}
+
+function stepDone() {
+  var d = wiz.done;
+  if (d.textOnly) return el('div', null, [
+    el('div', { class: 'yay' }, [el('p', { class: 'big', text: w('thanks_text_title') }), el('p', { text: w('thanks_text_line') })]),
+    el('div', { class: 'acts' }, [el('button', { type: 'button', class: 'btn ghost', text: w('help_another'), onclick: function () { resetWiz(); go(0); } })])
+  ]);
+  function list(items) { return el('ul', { class: 'info' }, items.map(function (it) { return el('li', null, [el('b', { text: it[0] }), typeof it[1] === 'string' ? el('span', { text: it[1] }) : it[1]]); })); }
+  var boothInfo = d.booth ? [
+    [w('done_label_when'), bk('done_when', { time: d.booth.time }) + (d.booth.setup ? '.' + bk('done_setup_extra') : '')],
+    [w('done_label_where'), bk('done_where')],
+    [w('done_label_parking'), bk('done_parking')],
+    [w('done_label_youll'), (d.booth.setup ? bk('done_youll_setup') : bk('done_youll_shift'))
+      + (BOOTH_ROWS[d.booth.rows[d.booth.rows.length - 1]].packUp ? bk('done_pack_up') : '')]
+  ] : null;
+  var stopInfo = d.stops.length ? [[w('done_label_when'), w('done_stops_when')]]
+    .concat(d.stops.map(function (st) { return [d.stops.length > 1 ? w('done_label_stop') : w('done_label_where'), st.title + (st.addr ? ', ' + st.addr : '') + (st.phone ? w('done_call_first', { phone: st.phone }) : '')]; }))
+    .concat([[w('done_label_flyers'), el('mark', { class: 'office', text: fmt(P.done) })], [w('done_label_youll'), w('done_ask')]]) : null;
+  var copied = el('p', { class: 'copied', hidden: true, text: w('friend_copied') });
+  var friendText = d.booth
+    ? bk('friend_text', { link: PAGE_LINK })
+    : w('friend_text_stop', { link: PAGE_LINK });
+  var both = d.booth && d.stops.length;
+  return el('div', null, [
+    el('div', { class: 'yay' }, [
+      el('p', { class: 'big', text: w('in_title', { name: d.first }) }),
+      el('p', { text: both ? bk(d.stops.length > 1 ? 'done_with_stops_many' : 'done_with_stops_one', { n: d.stops.length }) : d.booth ? bk('done_line_only') : d.stops.length > 1 ? w('in_stops_many', { n: d.stops.length }) : w('in_stops_one', { title: d.stops[0].title }) })
+    ]),
+    both ? el('p', { class: 'done-h', text: bk('done_heading') }) : null,
+    boothInfo ? list(boothInfo) : null,
+    both ? el('p', { class: 'done-h', text: d.stops.length > 1 ? w('done_flyer_heading_many') : w('done_flyer_heading_one') }) : null,
+    stopInfo ? list(stopInfo) : null,
+    el('div', { class: 'acts' }, [
+      d.booth ? el('a', { class: 'btn green', href: calLink(d.booth), target: /android/i.test(navigator.userAgent) ? '_blank' : null, rel: 'noopener', text: B.calendar.button }) : null,
+      el('button', { type: 'button', class: 'btn', text: w('bring_friend'), onclick: function () { shareFriend(friendText, copied); } }),
+      copied,
+      el('button', { type: 'button', class: 'btn ghost', text: w('signup_else'), onclick: function () { resetWiz(); go(0); } })
+    ]),
+    el('p', { class: 'fine', style: 'text-align:center' }, [w('done_plans')].concat(
+      CONTACT_EMAIL ? rich(w('done_plans_email'), { mail: changeMail(Object.keys(mine()).filter(function (id) { return known(id) && isMine(id); })) }) : [w('done_plans_tell')]
+    ))
+  ]);
+}
+
+function resetWiz() { wiz.done = null; wiz.kinds = []; wiz.booth = []; wiz.stops = []; wiz.own = ''; }
+
+/* ===== Sign up ===== */
+function claimAll(me, fr) {
+  if (!CONNECTED) { showNotice(w('not_switched_on')); return; }
+  var ids = picks();
+  var own = ownPlace(), ownId = null;
+  if (busy || (!ids.length && !own)) return;
+  busy = true; renderWiz();
+  var fs = friendSeats();
+  var boothTime = selRows().length ? timeFor(selRows()) + withFriend('@F@') : ''; // worked out before the spots become yours
+  var got = [], m = mine();
+  var chain = Promise.resolve();
+  ids.forEach(function (id) {
+    chain = chain.then(function () {
+      var token = newToken(), who = fs.indexOf(id) > -1 && fr ? fr : me;
+      return api({ action: 'claim', id: id, token: token, first: who.first, initial: who.initial }).then(function (r) {
+        if (r && r.tasks) taskState = r.tasks;
+        if (r && r.ok) { m[id] = token; setMine(m); got.push(id); return; }
+        throw (r || {});
+      });
+    });
+  });
+  // Their own place goes last, as a new row in the Sheet.
+  if (own) chain = chain.then(function () {
+    var token = newToken();
+    return api({ action: 'own', place: own, token: token, first: me.first, initial: me.initial }).then(function (r) {
+      if (r && r.tasks) taskState = r.tasks;
+      if (r && r.ok && r.id) { m[r.id] = token; setMine(m); got.push(r.id); ownId = r.id; return; }
+      var e = r || {}; e.own = true; throw e;
+    });
+  });
+  function cap(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
+  chain.then(function () {
+    busy = false;
+    var rs = selRows();
+    wiz.done = { first: cap(me.first),
+      booth: rs.length ? { time: boothTime.replace('@F@', fr ? cap(fr.first) : bk('friend_default')), setup: BOOTH_ROWS[rs[0]].setup, rows: rs } : null,
+      stops: wiz.stops.map(stopOf).concat(ownId ? [stopOf(ownId) || { title: own, addr: '' }] : []) };
+    wiz.booth = []; wiz.stops = []; wiz.own = ''; wiz.animate = true;
+    hideNotice(); say(w('live_signed_up')); snow();
+    renderAll();
+    document.getElementById('wiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }).catch(function (r) {
+    busy = false;
+    var gotBooth = got.some(function (g) { return rowOf(g) > -1; }), gotStop = got.some(stopOf);
+    // Keep what was saved; ask them to re-pick only what was lost.
+    wiz.booth = wiz.booth.filter(function (id) { return got.indexOf(id) === -1 && !taken(id); });
+    wiz.stops = wiz.stops.filter(function (id) { return got.indexOf(id) === -1 && !taken(id); });
+    if (gotBooth && !wiz.booth.length) wiz.kinds = wiz.kinds.filter(function (k) { return k !== 'booth'; });
+    if (ownId) wiz.own = '';
+    if (gotStop && !wiz.stops.length && !ownPlace()) wiz.kinds = wiz.kinds.filter(function (k) { return k !== 'stop'; });
+    var ownMsg = r && r.own ? ({ dup: w('own_dup'), 'bad-place': w('own_bad'), full: w('own_full') })[r.error] : null;
+    var savedMsg = got.length ? w('signed_up_for', { what: got.map(labelOf).join(', ') }) : '';
+    if (ownMsg) showNotice(savedMsg + ownMsg);
+    else if (got.length) showNotice(savedMsg + w('someone_took_other'));
+    else if (r && r.error === 'taken') showNotice(w('taken_notice'));
+    else if (r && r.error === 'bad-name') showNotice(w('bad_name_notice'));
+    else if (r && r.error === 'busy') showNotice(w('not_through_later'));
+    else showNotice(w('not_through'));
+    if (ownMsg) wiz.step = Math.max(0, flow().indexOf('stop'));
+    else if (got.length || (r && r.error === 'taken')) {
+      var want = wiz.kinds.indexOf('booth') > -1 && !wiz.booth.length ? 'booth' : wiz.kinds.indexOf('stop') > -1 && !wiz.stops.length && !ownPlace() ? 'stop' : 'name';
+      wiz.step = Math.max(0, flow().indexOf(want));
+    }
+    renderAll();
+  });
+}
+
+function act(action, id) {
+  if (!CONNECTED || busy) return;
+  var m = mine(), token = m[id];
+  if (!token) return;
+  busy = true;
+  api({ action: action, id: id, token: token }).then(function (r) {
+    busy = false;
+    if (r && r.tasks) taskState = r.tasks;
+    if (r && r.ok) {
+      if (action === 'release') { delete m[id]; setMine(m); say(w('live_removed', { what: labelOf(id) })); }
+      else say(w('live_done'));
+      hideNotice();
+    } else if (r && r.error === 'not-yours') {
+      delete m[id]; setMine(m);
+      showNotice(w('changed'));
+    } else showNotice(w('not_through_later'));
+    renderAll();
+  }).catch(function () { busy = false; showNotice(w('not_through')); });
+}
+
+/* ===== All spots list (for people who like to scroll) ===== */
+function renderAllSpots() {
+  var box = document.getElementById('all'); box.innerHTML = '';
+  function row(id, title) {
+    var s = taskState[id] || {};
+    var right = taken(id) ? el('span', { class: 'tag' + (s.done ? ' done' : ''), text: (s.done ? w('stop_done_by') : '') + (isMine(id) ? w('stop_you') : s.name) })
+      : el('button', { type: 'button', class: 'pick', text: fmt(BX.all_spots_pick), onclick: function () {
+          resetWiz(); var bo = rowOf(id) > -1; wiz.kinds = [bo ? 'booth' : 'stop']; if (bo) wiz.booth = [id]; else wiz.stops = [id]; go(flow().indexOf('name'));
+        } });
+    return el('div', { class: 'all-row' }, [el('span', { text: title }), right]);
+  }
+  if (BOOTH_OPEN) box.appendChild(el('h3', { text: fmt(BX.all_spots_booth) }));
+  if (BOOTH_OPEN) BOOTH_ROWS.forEach(function (r) { r.seats.forEach(function (id, i) { box.appendChild(row(id, (r.label ? r.label + ', ' : '') + r.time + ' · spot ' + (i + 1))); }); });
+  box.appendChild(el('h3', { text: fmt(BX.all_spots_flyers) }));
+  STOPS.forEach(function (st) { box.appendChild(row(st.id, st.title)); });
+  ownStops().forEach(function (st) { box.appendChild(row(st.id, st.title + ' ' + fmt(BX.all_spots_parent))); });
+}
+
+/* ===== Change of plans ===== */
+function changeMail(ids) {
+  var lines = ids.map(function (id) { var t = taskState[id] || {}; return '- ' + labelOf(id) + (t.name ? ' (' + t.name + ')' : ''); });
+  return 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(w('mail_subject'))
+    + '&body=' + encodeURIComponent(w('mail_body', { lines: lines.join('\n') }));
+}
+function renderFooter() {
+  var f = document.getElementById('foot'); f.innerHTML = '';
+  if (CONTACT_EMAIL) f.appendChild(el('span', null, [fmt(CFG.footerWithEmail) + ' ', el('a', { href: 'mailto:' + CONTACT_EMAIL, text: CONTACT_EMAIL }), '.']));
+  else f.textContent = fmt(CFG.footerNoEmail);
+}
+
+/* ===== Little extras ===== */
+function calLink(d) {
+  var a = BOOTH_ROWS[d.rows[0]], z = BOOTH_ROWS[d.rows[d.rows.length - 1]], C = B.calendar;
+  if (/android/i.test(navigator.userAgent)) {
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+      + '&text=' + encodeURIComponent(fmt(d.setup ? C.title_setup : C.title_shift))
+      + '&dates=' + a.start + '/' + z.end
+      + '&location=' + encodeURIComponent(fmt(C.location))
+      + '&details=' + encodeURIComponent(fmt(C.details) + (d.setup ? ' ' + fmt(C.setup_note) : '') + (z.packUp ? ' ' + fmt(C.pack_up_note) : '') + ' Details: ' + PAGE_LINK);
+  }
+  return '/team/cal/booth-' + a.key + (z === a ? '' : '-' + z.key) + '.ics';
+}
+
+function shareFriend(text, note) {
+  if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
+  function ok() { note.hidden = false; setTimeout(function () { note.hidden = true; }, 2500); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(ok, function () {});
+}
+
+function snow() {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var bu = el('div', { class: 'burst', 'aria-hidden': 'true' });
+  for (var i = 0; i < 26; i++) {
+    var s = el('span', { text: '❄' });
+    s.style.left = Math.random() * 100 + '%';
+    s.style.animationDelay = Math.random() * 0.6 + 's';
+    s.style.fontSize = 12 + Math.random() * 18 + 'px';
+    bu.appendChild(s);
+  }
+  document.body.appendChild(bu);
+  setTimeout(function () { bu.remove(); }, 3400);
+}
+
+/* ===== Flyer viewer ===== */
+var dlg = document.getElementById('flyer-dialog');
+document.getElementById('flyer-open').addEventListener('click', function () {
+  if (dlg.showModal) dlg.showModal(); else window.open(BX.flyer_image, '_blank');
+});
+document.getElementById('flyer-close').addEventListener('click', function () { dlg.close(); });
+dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+
+/* ===== Start ===== */
+renderAll();
+load();
+document.addEventListener('visibilitychange', function () {
+  if (!document.hidden && CONNECTED && !busy && !document.getElementById('w-first')) load();
+});
+</script>
+</body>
+</html>
